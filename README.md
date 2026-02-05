@@ -22,12 +22,6 @@ rich
 
 inquirer
 
-## Installation
-
-This project uses uv for dependency management.
-
-1. 
-
 # Interactive CLI To-Do List
 
 A terminal-based Task Manager featuring a beautiful UI, interactive prompts, and persistent storage.
